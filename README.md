@@ -21,11 +21,11 @@ I'm Aadi. I study CS at Georgia Tech and spend most of my time shipping: I'm a f
       <sub><b>Co-founder</b> · React, TypeScript, MCP, Capacitor · 10+ integrations · 50+ beta users before launch</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apply.twinly.tech"><img src="./assets/applytwin.svg" alt="ApplyTwin" width="100%"></a>
-      <h3><a href="https://apply.twinly.tech">ApplyTwin</a></h3>
-      Open-source job-search autopilot. Reads 600+ company career boards, tailors a one-page resume per posting with a fact check that blocks invented claims, and fills the application through your own Claude Code or Codex.
+      <a href="https://github.com/aadityamittal1/understudy"><img src="./assets/understudy.svg" alt="Understudy" width="100%"></a>
+      <h3><a href="https://github.com/aadityamittal1/understudy">Understudy</a></h3>
+      An open-source job-search autopilot that applies while you're away. It reads 600+ company career boards, tailors a one-page resume per posting with a fact check that blocks invented claims, fills the application through your own Claude Code or Codex, and tracks every reply.
       <br><br>
-      <sub>Python, Supabase, browser agents · free</sub>
+      <sub>Python, React, HeroUI, MCP, browser agents · MIT</sub>
     </td>
   </tr>
 </table>
